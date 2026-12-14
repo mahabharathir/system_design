@@ -1,0 +1,6 @@
+{
+  "name": "System Design Interview: Think Like a Senior Engineer (2026)",
+  "description": "Interactive senior-level system design interview handbook featuring a 45-minute framework, live distributed architecture simulator, capacity estimator, trade-off matrices, and production case studies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
